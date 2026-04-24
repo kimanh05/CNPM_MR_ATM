@@ -1,4 +1,4 @@
-# ATM System - OOP Implementation
+# ATM System
 
 ## 1. Introduction
 
